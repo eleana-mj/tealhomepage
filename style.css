@@ -1,6 +1,26 @@
 *{
-    color: aqua;
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+    color: #49e2ce;
+}
+
+img{
+    max-width: 100%;
+}
+*{
+    color: rgb(158, 247, 237);
+}
+
+.home-header {
+    display: flex;
+    width: 100%;
+    align-items: end;
+    justify-content: space-between;
+    padding: 16px;
+    background-color: rgba(0, 225, 225, 0.151);
+}
+
+.home-header ul {
+    display: flex;
+    gap: 10px;
+    list-style: none;
+    
 }
